@@ -1,0 +1,33 @@
+# Requirements for Dhiraj Project
+# Question 1 - Grid & Filter (Geospatial Analysis)
+
+# Core geospatial libraries
+geopandas>=0.14.0
+shapely>=2.0.0
+fiona>=1.9.0
+
+# Data manipulation and analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Geospatial projections
+pyproj>=3.6.0
+
+# Additional dependencies for geopandas
+rtree>=1.0.0
+
+# Question 2 - Create Dataset (Raster Processing)
+rasterio>=1.3.0
+scipy>=1.10.0
+tqdm>=4.65.0
+scikit-learn>=1.3.0
+
+# Question 3 - Train & Evaluate (Deep Learning)
+torch>=2.0.0
+torchvision>=0.15.0
+torchmetrics>=1.0.0
+Pillow>=10.0.0
+seaborn>=0.12.0
